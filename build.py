@@ -42,6 +42,7 @@ def rich(text, site):
     text = esc(text)
     text = re.sub(r'\*(.+?)\*', r'<em>\1</em>', text)
     text = re.sub(r'[\w.+-]+@[\w-]+\.[\w.-]+', lambda m: f'<a href="mailto:{m.group(0)}">{m.group(0)}</a>', text)
+    text = re.sub(r'https?://[^\s<]+', lambda m: f'<a href="{m.group(0)}" target="_blank" rel="noopener">{m.group(0)}</a>', text)
     return text
 
 

@@ -1,145 +1,151 @@
 {
-  "title": "November 2026 Calendar",
-  "subtitle": "Ordinary Time and the start of Advent — November 2026",
-  "month_heading": "November 2026",
+  "title": "December 2026 Calendar",
+  "subtitle": "Advent and Christmas — December 2026",
+  "month_heading": "December 2026",
   "entries": [
     {
-      "date": "2026-11-01",
-      "badge": {
-        "text": "Solemnity of All Saints",
-        "style": "feast"
-      },
-      "observance": "31st Sunday in Ordinary Time",
+      "date": "2026-12-01",
+      "observance": "Morning Prayer & Mass",
+      "details": "Bangor: 09:45 Morning Prayer & 10:00 Holy Mass"
+    },
+    {
+      "date": "2026-12-03",
+      "observance": "St Francis Xavier, Priest (Memorial)",
+      "details": "Bangor: 12:15 Holy Mass"
+    },
+    {
+      "date": "2026-12-05",
+      "observance": "Vigil Mass",
+      "details": "Caernarfon: 17:00 Vigil Mass"
+    },
+    {
+      "date": "2026-12-06",
+      "observance": "2nd Sunday of Advent",
       "details": "Bangor: 10:00 & 17:00 Holy Mass"
     },
     {
-      "date": "2026-11-02",
-      "badge": {
-        "text": "All Souls’ Day",
-        "style": "feast"
-      },
+      "date": "2026-12-07",
+      "observance": "St Ambrose, Bishop & Doctor (Memorial)",
       "details": "Bangor: 19:00 Holy Mass"
     },
     {
-      "date": "2026-11-03",
-      "observance": "Morning Prayer & Mass",
-      "details": "Bangor: 09:45 Morning Prayer & 10:00 Holy Mass"
+      "date": "2026-12-08",
+      "badge": {
+        "text": "Solemnity of the Immaculate Conception",
+        "style": "feast"
+      },
+      "details": "Bangor: 09:45 Holy Mass in Our Lady School — Bishop Peter"
     },
     {
-      "date": "2026-11-05",
-      "observance": "Weekday Mass",
+      "date": "2026-12-10",
+      "observance": "St John Roberts, Priest & Martyr",
       "details": "Bangor: 12:15 Holy Mass"
     },
     {
-      "date": "2026-11-07",
+      "date": "2026-12-11",
+      "observance": "Advent Confessions",
+      "details": "Porthmadog (Church of the Most Holy Redeemer): confessions from 11:00, Holy Mass at 12 noon"
+    },
+    {
+      "date": "2026-12-12",
       "observance": "Vigil Mass",
       "details": "Caernarfon: 17:00 Vigil Mass"
     },
     {
-      "date": "2026-11-08",
-      "observance": "32nd Sunday in Ordinary Time",
+      "date": "2026-12-13",
+      "badge": {
+        "text": "Gaudete Sunday",
+        "style": "feast"
+      },
+      "observance": "3rd Sunday of Advent",
+      "details": "Bangor: 10:00 & 17:00 Holy Mass — Advent wreath making in church after the 10:00 Mass"
+    },
+    {
+      "date": "2026-12-14",
+      "observance": "St John of the Cross, Priest & Doctor",
+      "details": "Bangor: 19:00 Holy Mass"
+    },
+    {
+      "date": "2026-12-15",
+      "observance": "Morning Prayer & Mass",
+      "details": "Bangor: 09:45 Morning Prayer & 10:00 Holy Mass"
+    },
+    {
+      "date": "2026-12-17",
+      "observance": "Weekday Mass",
+      "details": "Bangor: 12:15 Holy Mass"
+    },
+    {
+      "date": "2026-12-19",
+      "observance": "Vigil Mass",
+      "details": "Caernarfon: 17:00 Vigil Mass — Bangor: Eucharistic Adoration and Confessions 11:00–12:30"
+    },
+    {
+      "date": "2026-12-20",
+      "observance": "4th Sunday of Advent",
       "details": "Bangor: 10:00 & 17:00 Holy Mass"
     },
     {
-      "date": "2026-11-09",
-      "observance": "Weekday Mass",
+      "date": "2026-12-21",
+      "observance": "St Peter Canisius, Priest & Doctor",
       "details": "Bangor: 19:00 Holy Mass"
     },
     {
-      "date": "2026-11-10",
+      "date": "2026-12-22",
       "observance": "Morning Prayer & Mass",
       "details": "Bangor: 09:45 Morning Prayer & 10:00 Holy Mass"
     },
     {
-      "date": "2026-11-12",
-      "observance": "Weekday Mass",
-      "details": "Bangor: 12:15 Holy Mass"
+      "date": "2026-12-24",
+      "badge": {
+        "text": "Christmas Eve",
+        "style": "feast"
+      },
+      "details": "Bangor: 17:00 Christmas Eve Family Mass — Caernarfon: 20:00 Christmas Vigil Mass — Bangor: 23:30 Carols & Readings, followed by Midnight Mass at 00:00"
     },
     {
-      "date": "2026-11-14",
+      "date": "2026-12-25",
       "badge": {
-        "text": "Mass time change",
+        "text": "Christmas Day",
+        "style": "feast"
+      },
+      "details": "Bangor: 10:00 Christmas Mass — no Mass at 17:00"
+    },
+    {
+      "date": "2026-12-26",
+      "badge": {
+        "text": "St Stephen, the first Martyr",
         "style": "feast"
       },
       "observance": "Vigil Mass",
-      "details": "Bangor: 17:00 Vigil Mass — no Vigil Mass in Caernarfon this week"
+      "details": "Caernarfon: 17:00 Vigil Mass"
     },
     {
-      "date": "2026-11-15",
+      "date": "2026-12-27",
       "badge": {
-        "text": "First Holy Communion",
+        "text": "The Holy Family",
         "style": "feast"
       },
-      "observance": "33rd Sunday in Ordinary Time",
-      "details": "Bangor: 10:00 Holy Mass only (no 17:00 Mass) — Caernarfon: 12:30 First Holy Communion Mass"
+      "observance": "Sunday",
+      "details": "Bangor: 10:00 & 17:00 Holy Mass"
     },
     {
-      "date": "2026-11-16",
-      "observance": "Weekday Mass",
+      "date": "2026-12-28",
+      "badge": {
+        "text": "The Holy Innocents, Martyrs",
+        "style": "feast"
+      },
       "details": "Bangor: 19:00 Holy Mass"
     },
     {
-      "date": "2026-11-17",
-      "observance": "Morning Prayer & Mass",
+      "date": "2026-12-29",
+      "observance": "St Thomas Becket",
       "details": "Bangor: 09:45 Morning Prayer & 10:00 Holy Mass"
     },
     {
-      "date": "2026-11-19",
-      "observance": "Weekday Mass",
-      "details": "Bangor: 12:15 Holy Mass"
-    },
-    {
-      "date": "2026-11-21",
-      "observance": "Vigil Mass",
-      "details": "Caernarfon: 17:00 Vigil Mass"
-    },
-    {
-      "date": "2026-11-22",
-      "badge": {
-        "text": "Christ the King",
-        "style": "feast"
-      },
-      "observance": "34th Sunday in Ordinary Time",
-      "details": "Bangor: 10:00 & 17:00 Holy Mass — Thanksgiving Mass for Married Couples at 10:00"
-    },
-    {
-      "date": "2026-11-23",
-      "observance": "Weekday Mass",
-      "details": "Bangor: 19:00 Holy Mass"
-    },
-    {
-      "date": "2026-11-24",
-      "badge": {
-        "text": "No Holy Mass",
-        "style": "none"
-      },
-      "details": "Bangor: 09:45 volunteer-led Rosary — no Holy Mass because of the priests’ retreat"
-    },
-    {
-      "date": "2026-11-26",
-      "observance": "Weekday Mass",
-      "details": "Bangor: 12:15 Holy Mass"
-    },
-    {
-      "date": "2026-11-28",
-      "observance": "Vigil Mass",
-      "details": "Caernarfon: 17:00 Vigil Mass"
-    },
-    {
-      "date": "2026-11-29",
-      "badge": {
-        "text": "First Sunday of Advent",
-        "style": "feast"
-      },
-      "details": "Bangor: 10:00 & 17:00 Holy Mass — Family Eucharist at 10:00 with a blessing for birthdays"
-    },
-    {
-      "date": "2026-11-30",
-      "badge": {
-        "text": "St. Andrew, Apostle",
-        "style": "feast"
-      },
-      "details": "Bangor: 19:00 Holy Mass"
+      "date": "2026-12-31",
+      "observance": "St Sylvester I",
+      "details": "Bangor: 12:15 Thanksgiving Mass for the Year 2026"
     }
   ]
 }
